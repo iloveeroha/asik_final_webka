@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TRUEGYM - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+French+Canon:ital@0;1&family=Jersey+20&family=Jockey+One&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header py-3 bg-black">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-6 col-md-3">
+            <h2 class="logoText m-0">TRUEGYM</h2>
+          </div>
+          <div class="col-6 col-md-9 d-flex justify-content-end align-items-center">
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links gap-4 m-0 p-0">
+              <li><a href="index.html" class="active">Home</a></li>
+              <li><a href="trainers.html">Trainers</a></li>
+              <li><a href="schedule.html">Schedule</a></li>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="index.html#contacts">Contact</a></li>
+              <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="main py-5 section" id="home">
+      <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+          <div class="col-md-6">
+            <h1 class="bigTruegym">TRUEGYM</h1>
+            <p class="infoText">Health, energy, and joy<br />are closer than you think.</p>
+            <button class="signUp">Sign up</button>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="img1.png" class="img-fluid rounded hero-img" alt="Gym" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section section">
+      <div class="overlay">
+        <div class="about-text text-center">
+          <p>
+            TrueGym is a modern fitness club with new equipment, spacious rooms, and group programs for all levels.
+            Experienced trainers will help you achieve your goals and make exercise a part of your life.
+          </p>
+          <p>Our mission is to inspire you to move forward and stay healthy every day.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="weather-section section py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Today's Weather in Astana</h2>
+          <p>Plan your workout with current weather conditions</p>
+        </div>
+        <div id="weatherWidget" class="weather-widget text-center">
+          <div class="spinner-border text-light" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="part4 section">
+      <div class="stars">
+        <img src="Star 4.png" alt="" class="star" />
+        <img src="Star 5.png" alt="" class="star" />
+        <img src="Star 6.png" alt="" class="star" />
+      </div>
+      <div class="container content-over">
+        <div class="row justify-content-center g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="price-card">
+              <h4>Basics</h4>
+              <p>Access to the gym<br />Every day<br />9:00–17:00<br />1 month – 12,000 ₸</p>
+              <button class="btn btn-dark mt-3 add-to-cart" data-plan="Basics" data-price="12000">Select</button>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="price-card">
+              <h4>Standard</h4>
+              <p>Unlimited gym<br />Group workouts<br />3 months – 30,000 ₸</p>
+              <button class="btn btn-dark mt-3 add-to-cart" data-plan="Standard" data-price="30000">Select</button>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="price-card">
+              <h4>Premium</h4>
+              <p>24/7 access + VIP<br />4 personal sessions<br />6 months – 70,000 ₸</p>
+              <button class="btn btn-dark mt-3 add-to-cart" data-plan="Premium" data-price="70000">Select</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="consultation-section section text-center py-5">
+      <div class="container">
+        <h2 class="mb-4 fw-bold">Would you like a personal consultation?</h2>
+        <p class="mb-4 fs-5">Leave a request, we will contact you shortly</p>
+        <form id="consultForm" class="d-flex justify-content-center flex-wrap gap-3" autocomplete="off">
+          <input type="tel" id="phone" class="form-control w-auto" placeholder="+7XXXXXXXXXX" required inputmode="tel" />
+          <input type="text" id="name" class="form-control w-auto" placeholder="Name" required minlength="2" />
+          <input type="email" id="email" class="form-control w-auto" placeholder="Email" required />
+          <button type="submit" class="btn btn-dark">Send</button>
+        </form>
+        <p id="formMessage" class="mt-3 fw-bold" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer class="text-center py-4 bg-black text-white">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5>TRUEGYM</h5>
+            <p>Your fitness journey starts here</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-white">Home</a></li>
+              <li><a href="trainers.html" class="text-white">Trainers</a></li>
+              <li><a href="schedule.html" class="text-white">Schedule</a></li>
+              <li><a href="shop.html" class="text-white">Shop</a></li>
+              <li><a href="blog.html" class="text-white">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Contact</h5>
+            <p>📞 +7 777 123 4567<br />📧 info@truegym.kz<br />📍 Astana, Kazakhstan</p>
+          </div>
+        </div>
+        <hr class="bg-white" />
+        <p class="m-0">© 2025 TRUEGYM. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="javascript.js"></script>
+  </body>
+</html>
